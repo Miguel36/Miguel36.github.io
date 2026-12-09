@@ -1,0 +1,1 @@
+import{t as e}from"./pause.BwwBbAT5.js";function t(){let t=document.querySelector(`[data-marquee]`),n=t?.querySelector(`[data-pause]`);t&&n&&e(n,e=>t.toggleAttribute(`data-paused`,e))}t();

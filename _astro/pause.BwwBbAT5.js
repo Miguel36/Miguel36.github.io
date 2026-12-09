@@ -1,0 +1,1 @@
+import{i as e}from"./motion.b8VWSytj.js";function t(t,n){let r=!1,i=()=>t.hidden=e.matches;t.addEventListener(`click`,()=>{r=!r,t.toggleAttribute(`data-paused`,r);let e=r?t.dataset.labelPlay:t.dataset.labelPause;t.setAttribute(`aria-label`,e??``),n(r)}),e.addEventListener(`change`,i),i()}export{t};
